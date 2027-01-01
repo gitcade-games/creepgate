@@ -1,5 +1,5 @@
 /**
- * Tower Defense bootstrap (host glue). The GAME is data — game.json + config.json +
+ * Creepgate bootstrap (host glue). The GAME is data — game.json + config.json +
  * src/scenes/{title,play,over}.json composing @gitcade/library + SDK parts and two
  * custom systems (`tower-build`, `creep-accounting`). 100% of the balance is in
  * config.json (no value is hardcoded in host glue).

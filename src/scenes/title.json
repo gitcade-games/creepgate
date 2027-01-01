@@ -15,7 +15,7 @@
     },
     {
       "id": "title-heading",
-      "sprite": { "kind": "text", "text": "TOWER DEFENSE", "font": "48px monospace", "color": "#ffcd75", "align": "center" },
+      "sprite": { "kind": "text", "text": "CREEPGATE", "font": "48px monospace", "color": "#ffcd75", "align": "center" },
       "size": { "w": 760, "h": 56 }, "position": { "x": 400, "y": 150 }, "tags": ["ui"], "layer": 100, "behaviors": []
     },
     {

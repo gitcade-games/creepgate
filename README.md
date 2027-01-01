@@ -1,4 +1,4 @@
-# Tower Defense — a GitCade ecosystem game
+# Creepgate — a GitCade ecosystem game
 
 Place turrets along the creep path, spend the gold from each kill on upgrades, and
 hold the line through **10 escalating waves**. **100% of its balance lives in

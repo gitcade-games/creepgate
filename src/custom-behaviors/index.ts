@@ -5,9 +5,9 @@ import { num, str } from "@gitcade/sdk";
 import { snapToGrid } from "@gitcade/library";
 
 /**
- * Tower Defense's two custom systems. Both are written param-driven — every
+ * Creepgate's two custom systems. Both are written param-driven — every
  * balance value arrives via `$cfg` from config.json, none is hardcoded here — so
- * Tower Defense keeps 100% of its balance in config.json. A click-to-place build
+ * Creepgate keeps 100% of its balance in config.json. A click-to-place build
  * system and event-driven economy/objective counters.
  *
  * `tower-build` is the geometry of placement: it reads the SDK click EDGE, snaps the

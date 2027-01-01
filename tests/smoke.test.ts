@@ -12,7 +12,7 @@ import { registerCustomBehaviors } from "../src/custom-behaviors/index.js";
 type Cfg = Record<string, number>;
 
 /**
- * The headless smoke boot `gitcade validate` defers to. Tower Defense composes a
+ * The headless smoke boot `gitcade validate` defers to. Creepgate composes a
  * data-tilemap road (towers refused on it), click-to-place, grid-snap, the
  * `transaction` buy, and a data flow (title → play → over). This test exercises the
  * whole loop headlessly AND locks:
@@ -86,7 +86,7 @@ function autoWin(cfg: Cfg, maxFrames = 60000) {
   return { game, w, frames: f };
 }
 
-describe("tower-defense smoke", () => {
+describe("creepgate smoke", () => {
   it("enters play, places a turret on a CLICK, and runs without throwing", () => {
     const { game, w } = boot(config as Cfg);
     expect(game.scene.id).toBe("play");
